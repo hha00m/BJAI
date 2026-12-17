@@ -1,0 +1,1158 @@
+[
+ {
+  "pool": "A1",
+  "name": "0xhappy33/hackerrank_python",
+  "comment_language": "English",
+  "n_qualifying_py": 33,
+  "date_range": [
+   "2017-11-26",
+   "2018-02-06"
+  ],
+  "url": "https://github.com/0xhappy33/hackerrank_python"
+ },
+ {
+  "pool": "A1",
+  "name": "Claayton/PythonExercises",
+  "comment_language": "English",
+  "n_qualifying_py": 119,
+  "date_range": [
+   "2021-06-20",
+   "2021-08-04"
+  ],
+  "url": "https://github.com/Claayton/PythonExercises"
+ },
+ {
+  "pool": "A1",
+  "name": "IamOmaR22/Python_Crash_Course_and_Coursera_Course",
+  "comment_language": "English",
+  "n_qualifying_py": 32,
+  "date_range": [
+   "2020-02-20",
+   "2020-09-07"
+  ],
+  "url": "https://github.com/IamOmaR22/Python_Crash_Course_and_Coursera_Course"
+ },
+ {
+  "pool": "A1",
+  "name": "IanFindlay/automate-the-boring-stuff-projects",
+  "comment_language": "English",
+  "n_qualifying_py": 37,
+  "date_range": [
+   "2017-12-21",
+   "2020-12-09"
+  ],
+  "url": "https://github.com/IanFindlay/automate-the-boring-stuff-projects"
+ },
+ {
+  "pool": "A1",
+  "name": "MrRioja/learning-python",
+  "comment_language": "English",
+  "n_qualifying_py": 24,
+  "date_range": [
+   "2020-12-19",
+   "2020-12-24"
+  ],
+  "url": "https://github.com/MrRioja/learning-python"
+ },
+ {
+  "pool": "A1",
+  "name": "ToJen/LearnPythonTheHardWay",
+  "comment_language": "English",
+  "n_qualifying_py": 40,
+  "date_range": [
+   "2017-03-13",
+   "2017-03-23"
+  ],
+  "url": "https://github.com/ToJen/LearnPythonTheHardWay"
+ },
+ {
+  "pool": "A1",
+  "name": "VikramTiwari/learnpythonthehardway-python3",
+  "comment_language": "English",
+  "n_qualifying_py": 35,
+  "date_range": [
+   "2017-03-02",
+   "2017-06-14"
+  ],
+  "url": "https://github.com/VikramTiwari/learnpythonthehardway-python3"
+ },
+ {
+  "pool": "A1",
+  "name": "Yak0xff/Learn-Python-The-Hard-Way",
+  "comment_language": "English",
+  "n_qualifying_py": 10,
+  "date_range": [
+   "2018-04-21",
+   "2018-04-21"
+  ],
+  "url": "https://github.com/Yak0xff/Learn-Python-The-Hard-Way"
+ },
+ {
+  "pool": "A1",
+  "name": "adityamangal1/PyThon-ProGrammIng",
+  "comment_language": "English",
+  "n_qualifying_py": 115,
+  "date_range": [
+   "2020-08-19",
+   "2021-05-19"
+  ],
+  "url": "https://github.com/adityamangal1/PyThon-ProGrammIng"
+ },
+ {
+  "pool": "A1",
+  "name": "beardedsamwise/Python-Crash-Course",
+  "comment_language": "English",
+  "n_qualifying_py": 114,
+  "date_range": [
+   "2019-05-27",
+   "2019-06-24"
+  ],
+  "url": "https://github.com/beardedsamwise/Python-Crash-Course"
+ },
+ {
+  "pool": "A1",
+  "name": "bencami22/PythonTheHardWay",
+  "comment_language": "English",
+  "n_qualifying_py": 58,
+  "date_range": [
+   "2018-08-06",
+   "2018-09-08"
+  ],
+  "url": "https://github.com/bencami22/PythonTheHardWay"
+ },
+ {
+  "pool": "A1",
+  "name": "gregorulm/think_python",
+  "comment_language": "English",
+  "n_qualifying_py": 39,
+  "date_range": [
+   "2013-08-15",
+   "2013-08-19"
+  ],
+  "url": "https://github.com/gregorulm/think_python"
+ },
+ {
+  "pool": "A1",
+  "name": "hachahoud/Python-Crash-Course",
+  "comment_language": "English",
+  "n_qualifying_py": 93,
+  "date_range": [
+   "2018-11-21",
+   "2019-10-02"
+  ],
+  "url": "https://github.com/hachahoud/Python-Crash-Course"
+ },
+ {
+  "pool": "A1",
+  "name": "hairuo/LearnPythonCrashCourse",
+  "comment_language": "English",
+  "n_qualifying_py": 110,
+  "date_range": [
+   "2017-06-09",
+   "2017-06-25"
+  ],
+  "url": "https://github.com/hairuo/LearnPythonCrashCourse"
+ },
+ {
+  "pool": "A1",
+  "name": "indraaani/LPTHW",
+  "comment_language": "English",
+  "n_qualifying_py": 52,
+  "date_range": [
+   "2017-09-22",
+   "2017-11-15"
+  ],
+  "url": "https://github.com/indraaani/LPTHW"
+ },
+ {
+  "pool": "A1",
+  "name": "jwtiyar/PyHardWay",
+  "comment_language": "English",
+  "n_qualifying_py": 57,
+  "date_range": [
+   "2020-08-26",
+   "2020-10-16"
+  ],
+  "url": "https://github.com/jwtiyar/PyHardWay"
+ },
+ {
+  "pool": "A1",
+  "name": "kmalakhova/Python_Crash_Course",
+  "comment_language": "English",
+  "n_qualifying_py": 34,
+  "date_range": [
+   "2020-08-18",
+   "2020-09-21"
+  ],
+  "url": "https://github.com/kmalakhova/Python_Crash_Course"
+ },
+ {
+  "pool": "A1",
+  "name": "kudeh/automate-the-boring-stuff-projects",
+  "comment_language": "English",
+  "n_qualifying_py": 37,
+  "date_range": [
+   "2019-04-15",
+   "2021-07-04"
+  ],
+  "url": "https://github.com/kudeh/automate-the-boring-stuff-projects"
+ },
+ {
+  "pool": "A1",
+  "name": "lprescott/Automating_the_Boring_Stuff",
+  "comment_language": "English",
+  "n_qualifying_py": 68,
+  "date_range": [
+   "2018-05-26",
+   "2018-06-01"
+  ],
+  "url": "https://github.com/lprescott/Automating_the_Boring_Stuff"
+ },
+ {
+  "pool": "A1",
+  "name": "melihcanyardi/Automate-the-Boring-Stuff-with-Python",
+  "comment_language": "English",
+  "n_qualifying_py": 55,
+  "date_range": [
+   "2020-11-10",
+   "2020-11-10"
+  ],
+  "url": "https://github.com/melihcanyardi/Automate-the-Boring-Stuff-with-Python"
+ },
+ {
+  "pool": "A1",
+  "name": "melihcanyardi/Python-Crash-Course-2e-Part-I",
+  "comment_language": "English",
+  "n_qualifying_py": 139,
+  "date_range": [
+   "2021-03-03",
+   "2021-03-03"
+  ],
+  "url": "https://github.com/melihcanyardi/Python-Crash-Course-2e-Part-I"
+ },
+ {
+  "pool": "A1",
+  "name": "michalkasiarz/automate-the-boring-stuff-with-python",
+  "comment_language": "English",
+  "n_qualifying_py": 93,
+  "date_range": [
+   "2020-04-03",
+   "2020-04-03"
+  ],
+  "url": "https://github.com/michalkasiarz/automate-the-boring-stuff-with-python"
+ },
+ {
+  "pool": "A1",
+  "name": "naflymim/python-exercises",
+  "comment_language": "English",
+  "n_qualifying_py": 18,
+  "date_range": [
+   "2018-10-09",
+   "2018-10-19"
+  ],
+  "url": "https://github.com/naflymim/python-exercises"
+ },
+ {
+  "pool": "A1",
+  "name": "nairarunraj/LearnPythonTheHardWay",
+  "comment_language": "English",
+  "n_qualifying_py": 36,
+  "date_range": [
+   "2017-06-04",
+   "2017-06-18"
+  ],
+  "url": "https://github.com/nairarunraj/LearnPythonTheHardWay"
+ },
+ {
+  "pool": "A1",
+  "name": "nirmalya8/automatetheboringstuffwithpython",
+  "comment_language": "English",
+  "n_qualifying_py": 11,
+  "date_range": [
+   "2021-03-28",
+   "2021-04-13"
+  ],
+  "url": "https://github.com/nirmalya8/automatetheboringstuffwithpython"
+ },
+ {
+  "pool": "A1",
+  "name": "onyx86-64/Automate-the-Boring-Stuff-with-Python",
+  "comment_language": "English",
+  "n_qualifying_py": 25,
+  "date_range": [
+   "2020-10-08",
+   "2020-11-22"
+  ],
+  "url": "https://github.com/onyx86-64/Automate-the-Boring-Stuff-with-Python"
+ },
+ {
+  "pool": "A1",
+  "name": "pablogalve/Python-Learning",
+  "comment_language": "English",
+  "n_qualifying_py": 11,
+  "date_range": [
+   "2020-12-25",
+   "2020-12-26"
+  ],
+  "url": "https://github.com/pablogalve/Python-Learning"
+ },
+ {
+  "pool": "A1",
+  "name": "renjithsraj/codecademy-python-exercises",
+  "comment_language": "English",
+  "n_qualifying_py": 248,
+  "date_range": [
+   "2017-10-04",
+   "2017-10-04"
+  ],
+  "url": "https://github.com/renjithsraj/codecademy-python-exercises"
+ },
+ {
+  "pool": "A1",
+  "name": "s0mnaths/Automate-the-Boring-Stuff-with-Python-Solutions",
+  "comment_language": "English",
+  "n_qualifying_py": 42,
+  "date_range": [
+   "2021-01-04",
+   "2021-01-08"
+  ],
+  "url": "https://github.com/s0mnaths/Automate-the-Boring-Stuff-with-Python-Solutions"
+ },
+ {
+  "pool": "A1",
+  "name": "sapo83/Shaw.Hard.Way",
+  "comment_language": "English",
+  "n_qualifying_py": 15,
+  "date_range": [
+   "2018-04-14",
+   "2018-04-21"
+  ],
+  "url": "https://github.com/sapo83/Shaw.Hard.Way"
+ },
+ {
+  "pool": "A1",
+  "name": "systrauss/Python-Crash-Course",
+  "comment_language": "English",
+  "n_qualifying_py": 31,
+  "date_range": [
+   "2018-04-29",
+   "2018-05-12"
+  ],
+  "url": "https://github.com/systrauss/Python-Crash-Course"
+ },
+ {
+  "pool": "A1",
+  "name": "taizoku/atbs",
+  "comment_language": "English",
+  "n_qualifying_py": 87,
+  "date_range": [
+   "2018-11-01",
+   "2020-02-05"
+  ],
+  "url": "https://github.com/taizoku/atbs"
+ },
+ {
+  "pool": "A1",
+  "name": "valeriybercha/automate-the-boring-stuff",
+  "comment_language": "English",
+  "n_qualifying_py": 18,
+  "date_range": [
+   "2021-03-04",
+   "2021-06-14"
+  ],
+  "url": "https://github.com/valeriybercha/automate-the-boring-stuff"
+ },
+ {
+  "pool": "A1",
+  "name": "wlodpawlowski/python-programs-set-1",
+  "comment_language": "English",
+  "n_qualifying_py": 30,
+  "date_range": [
+   "2018-12-03",
+   "2019-03-10"
+  ],
+  "url": "https://github.com/wlodpawlowski/python-programs-set-1"
+ },
+ {
+  "pool": "A1",
+  "name": "yashrajkakkad/Automate-The-Boring-Stuff-Solutions",
+  "comment_language": "English",
+  "n_qualifying_py": 12,
+  "date_range": [
+   "2019-06-19",
+   "2020-10-04"
+  ],
+  "url": "https://github.com/yashrajkakkad/Automate-The-Boring-Stuff-Solutions"
+ },
+ {
+  "pool": "A1",
+  "name": "zspatter/automate-the-boring-stuff",
+  "comment_language": "English",
+  "n_qualifying_py": 85,
+  "date_range": [
+   "2019-05-24",
+   "2020-01-17"
+  ],
+  "url": "https://github.com/zspatter/automate-the-boring-stuff"
+ },
+ {
+  "pool": "A2",
+  "name": "AyberkOzkan/Learning-Python",
+  "comment_language": "Turkish (+some English)",
+  "n_qualifying_py": 22,
+  "date_range": [
+   "2022-04-13",
+   "2022-06-25"
+  ],
+  "url": "https://github.com/AyberkOzkan/Learning-Python"
+ },
+ {
+  "pool": "A2",
+  "name": "ErikDMCosta/CEV-Practices_Python-World_1",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 33,
+  "date_range": [
+   "2020-12-13",
+   "2020-12-13"
+  ],
+  "url": "https://github.com/ErikDMCosta/CEV-Practices_Python-World_1"
+ },
+ {
+  "pool": "A2",
+  "name": "ErikDMCosta/CEV-Praticas_Python-Mundo_3",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 57,
+  "date_range": [
+   "2021-11-24",
+   "2021-11-24"
+  ],
+  "url": "https://github.com/ErikDMCosta/CEV-Praticas_Python-Mundo_3"
+ },
+ {
+  "pool": "A2",
+  "name": "GabrielReira/Python-Exercises",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 36,
+  "date_range": [
+   "2020-09-16",
+   "2021-02-03"
+  ],
+  "url": "https://github.com/GabrielReira/Python-Exercises"
+ },
+ {
+  "pool": "A2",
+  "name": "MechaArms/Exercicios-Python-1",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 18,
+  "date_range": [
+   "2022-04-30",
+   "2022-04-30"
+  ],
+  "url": "https://github.com/MechaArms/Exercicios-Python-1"
+ },
+ {
+  "pool": "A2",
+  "name": "MechaArms/Exercicios-Python-2",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 28,
+  "date_range": [
+   "2022-05-02",
+   "2022-05-02"
+  ],
+  "url": "https://github.com/MechaArms/Exercicios-Python-2"
+ },
+ {
+  "pool": "A2",
+  "name": "andreinaoliveira/Exercicios-Python",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 55,
+  "date_range": [
+   "2022-04-01",
+   "2022-04-01"
+  ],
+  "url": "https://github.com/andreinaoliveira/Exercicios-Python"
+ },
+ {
+  "pool": "A2",
+  "name": "bighuang624/Python-Learning",
+  "comment_language": "Chinese",
+  "n_qualifying_py": 10,
+  "date_range": [
+   "2018-08-07",
+   "2018-09-14"
+  ],
+  "url": "https://github.com/bighuang624/Python-Learning"
+ },
+ {
+  "pool": "A2",
+  "name": "bryan-lima/python-cursoemvideo",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 118,
+  "date_range": [
+   "2020-12-13",
+   "2021-01-23"
+  ],
+  "url": "https://github.com/bryan-lima/python-cursoemvideo"
+ },
+ {
+  "pool": "A2",
+  "name": "chng3/Python_work",
+  "comment_language": "Chinese comments, English identifiers/prints (PCC)",
+  "n_qualifying_py": 72,
+  "date_range": [
+   "2018-11-05",
+   "2018-11-29"
+  ],
+  "url": "https://github.com/chng3/Python_work"
+ },
+ {
+  "pool": "A2",
+  "name": "clarasdfgh/Curso_python",
+  "comment_language": "Spanish",
+  "n_qualifying_py": 24,
+  "date_range": [
+   "2020-10-20",
+   "2020-12-06"
+  ],
+  "url": "https://github.com/clarasdfgh/Curso_python"
+ },
+ {
+  "pool": "A2",
+  "name": "francobalich/CursoPython-TW",
+  "comment_language": "Spanish",
+  "n_qualifying_py": 12,
+  "date_range": [
+   "2022-03-18",
+   "2022-04-15"
+  ],
+  "url": "https://github.com/francobalich/CursoPython-TW"
+ },
+ {
+  "pool": "A2",
+  "name": "gabmotamelo/ExerciciosPython-CursoemVideo",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 101,
+  "date_range": [
+   "2021-08-28",
+   "2021-08-28"
+  ],
+  "url": "https://github.com/gabmotamelo/ExerciciosPython-CursoemVideo"
+ },
+ {
+  "pool": "A2",
+  "name": "gguilherme42/CursoEmVideo_Python",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 98,
+  "date_range": [
+   "2020-02-18",
+   "2020-03-21"
+  ],
+  "url": "https://github.com/gguilherme42/CursoEmVideo_Python"
+ },
+ {
+  "pool": "A2",
+  "name": "jonasht/CursoEmVideo-CursoDePython3",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 73,
+  "date_range": [
+   "2021-02-22",
+   "2021-10-29"
+  ],
+  "url": "https://github.com/jonasht/CursoEmVideo-CursoDePython3"
+ },
+ {
+  "pool": "A2",
+  "name": "jonasht/cursoIntesivoDePython",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 326,
+  "date_range": [
+   "2021-01-07",
+   "2021-06-19"
+  ],
+  "url": "https://github.com/jonasht/cursoIntesivoDePython"
+ },
+ {
+  "pool": "A2",
+  "name": "kmclara/Estudo_Guanabara_Mundo01_",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 48,
+  "date_range": [
+   "2021-10-09",
+   "2021-10-09"
+  ],
+  "url": "https://github.com/kmclara/Estudo_Guanabara_Mundo01_"
+ },
+ {
+  "pool": "A2",
+  "name": "kmclara/Estudos_Guanabara_Python_Mundo02",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 17,
+  "date_range": [
+   "2021-10-11",
+   "2021-12-06"
+  ],
+  "url": "https://github.com/kmclara/Estudos_Guanabara_Python_Mundo02"
+ },
+ {
+  "pool": "A2",
+  "name": "marimaccos/python-3-curso",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 59,
+  "date_range": [
+   "2021-10-26",
+   "2021-10-26"
+  ],
+  "url": "https://github.com/marimaccos/python-3-curso"
+ },
+ {
+  "pool": "A2",
+  "name": "mpbruder/python03",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 202,
+  "date_range": [
+   "2020-06-10",
+   "2020-06-16"
+  ],
+  "url": "https://github.com/mpbruder/python03"
+ },
+ {
+  "pool": "A2",
+  "name": "sooleymanli/Python-Exercises-1",
+  "comment_language": "Azerbaijani (+English identifiers)",
+  "n_qualifying_py": 20,
+  "date_range": [
+   "2021-06-06",
+   "2021-06-06"
+  ],
+  "url": "https://github.com/sooleymanli/Python-Exercises-1"
+ },
+ {
+  "pool": "A2",
+  "name": "sooleymanli/Python-Exercises-2",
+  "comment_language": "Azerbaijani (+English identifiers)",
+  "n_qualifying_py": 27,
+  "date_range": [
+   "2021-06-16",
+   "2021-06-16"
+  ],
+  "url": "https://github.com/sooleymanli/Python-Exercises-2"
+ },
+ {
+  "pool": "A2",
+  "name": "valencprado/py-curso-em-video",
+  "comment_language": "Portuguese",
+  "n_qualifying_py": 34,
+  "date_range": [
+   "2022-04-22",
+   "2022-04-23"
+  ],
+  "url": "https://github.com/valencprado/py-curso-em-video"
+ },
+ {
+  "pool": "A2",
+  "name": "xugaoyi/python-learn",
+  "comment_language": "Chinese",
+  "n_qualifying_py": 11,
+  "date_range": [
+   "2019-11-07",
+   "2019-11-12"
+  ],
+  "url": "https://github.com/xugaoyi/python-learn"
+ },
+ {
+  "pool": "B1",
+  "name": "requests==2.25.1",
+  "comment_language": "English",
+  "n_qualifying_py": 32,
+  "n_py_3_to_150_lines": 21,
+  "date_range": [
+   "2020-12-16",
+   "2020-12-16"
+  ],
+  "release_date": "2020-12-16",
+  "url": "https://pypi.org/project/requests/2.25.1/"
+ },
+ {
+  "pool": "B1",
+  "name": "click==7.1.2",
+  "comment_language": "English",
+  "n_qualifying_py": 57,
+  "n_py_3_to_150_lines": 30,
+  "date_range": [
+   "2020-04-27",
+   "2020-04-27"
+  ],
+  "release_date": "2020-04-27",
+  "url": "https://pypi.org/project/click/7.1.2/"
+ },
+ {
+  "pool": "B1",
+  "name": "attrs==20.3.0",
+  "comment_language": "English",
+  "n_qualifying_py": 33,
+  "n_py_3_to_150_lines": 15,
+  "date_range": [
+   "2020-11-05",
+   "2020-11-05"
+  ],
+  "release_date": "2020-11-05",
+  "url": "https://pypi.org/project/attrs/20.3.0/"
+ },
+ {
+  "pool": "B1",
+  "name": "more-itertools==8.6.0",
+  "comment_language": "English",
+  "n_qualifying_py": 7,
+  "n_py_3_to_150_lines": 2,
+  "date_range": [
+   "2020-10-30",
+   "2020-10-30"
+  ],
+  "release_date": "2020-10-30",
+  "url": "https://pypi.org/project/more-itertools/8.6.0/"
+ },
+ {
+  "pool": "B1",
+  "name": "tabulate==0.8.7",
+  "comment_language": "English",
+  "n_qualifying_py": 10,
+  "n_py_3_to_150_lines": 5,
+  "date_range": [
+   "2020-03-22",
+   "2020-03-22"
+  ],
+  "release_date": "2020-03-22",
+  "url": "https://pypi.org/project/tabulate/0.8.7/"
+ },
+ {
+  "pool": "B1",
+  "name": "toolz==0.11.1",
+  "comment_language": "English",
+  "n_qualifying_py": 29,
+  "n_py_3_to_150_lines": 19,
+  "date_range": [
+   "2020-09-24",
+   "2020-09-24"
+  ],
+  "release_date": "2020-09-24",
+  "url": "https://pypi.org/project/toolz/0.11.1/"
+ },
+ {
+  "pool": "B1",
+  "name": "boltons==20.2.1",
+  "comment_language": "English",
+  "n_qualifying_py": 30,
+  "n_py_3_to_150_lines": 6,
+  "date_range": [
+   "2020-08-12",
+   "2020-08-12"
+  ],
+  "release_date": "2020-08-12",
+  "url": "https://pypi.org/project/boltons/20.2.1/"
+ },
+ {
+  "pool": "B1",
+  "name": "python-dateutil==2.8.1",
+  "comment_language": "English",
+  "n_qualifying_py": 37,
+  "n_py_3_to_150_lines": 21,
+  "date_range": [
+   "2019-11-03",
+   "2019-11-03"
+  ],
+  "release_date": "2019-11-03",
+  "url": "https://pypi.org/project/python-dateutil/2.8.1/"
+ },
+ {
+  "pool": "B1",
+  "name": "six==1.15.0",
+  "comment_language": "English",
+  "n_qualifying_py": 4,
+  "n_py_3_to_150_lines": 1,
+  "date_range": [
+   "2020-05-21",
+   "2020-05-21"
+  ],
+  "release_date": "2020-05-21",
+  "url": "https://pypi.org/project/six/1.15.0/"
+ },
+ {
+  "pool": "B1",
+  "name": "idna==2.10",
+  "comment_language": "English",
+  "n_qualifying_py": 14,
+  "n_py_3_to_150_lines": 10,
+  "date_range": [
+   "2020-06-27",
+   "2020-06-27"
+  ],
+  "release_date": "2020-06-27",
+  "url": "https://pypi.org/project/idna/2.10/"
+ },
+ {
+  "pool": "B1",
+  "name": "docopt==0.6.2",
+  "comment_language": "English",
+  "n_qualifying_py": 19,
+  "n_py_3_to_150_lines": 18,
+  "date_range": [
+   "2014-06-16",
+   "2014-06-16"
+  ],
+  "release_date": "2014-06-16",
+  "url": "https://pypi.org/project/docopt/0.6.2/"
+ },
+ {
+  "pool": "B1",
+  "name": "humanize==3.2.0",
+  "comment_language": "English",
+  "n_qualifying_py": 10,
+  "n_py_3_to_150_lines": 6,
+  "date_range": [
+   "2020-12-12",
+   "2020-12-12"
+  ],
+  "release_date": "2020-12-12",
+  "url": "https://pypi.org/project/humanize/3.2.0/"
+ },
+ {
+  "pool": "B2",
+  "name": "pypinyin==0.40.0",
+  "comment_language": "Chinese comments/docstrings",
+  "n_qualifying_py": 29,
+  "n_py_3_to_150_lines": 23,
+  "date_range": [
+   "2020-11-22",
+   "2020-11-22"
+  ],
+  "release_date": "2020-11-22",
+  "url": "https://pypi.org/project/pypinyin/0.40.0/"
+ },
+ {
+  "pool": "B2",
+  "name": "tushare==1.2.62",
+  "comment_language": "Chinese docstrings/comments",
+  "n_qualifying_py": 115,
+  "n_py_3_to_150_lines": 82,
+  "date_range": [
+   "2020-10-16",
+   "2020-10-16"
+  ],
+  "release_date": "2020-10-16",
+  "url": "https://pypi.org/project/tushare/1.2.62/"
+ },
+ {
+  "pool": "B2",
+  "name": "baostock==0.8.8",
+  "comment_language": "Chinese comments/docstrings",
+  "n_qualifying_py": 50,
+  "n_py_3_to_150_lines": 38,
+  "date_range": [
+   "2019-01-25",
+   "2019-01-25"
+  ],
+  "release_date": "2019-01-25",
+  "url": "https://pypi.org/project/baostock/0.8.8/"
+ },
+ {
+  "pool": "B2",
+  "name": "wxpy==0.3.9.8",
+  "comment_language": "Chinese docstrings",
+  "n_qualifying_py": 44,
+  "n_py_3_to_150_lines": 35,
+  "date_range": [
+   "2017-06-27",
+   "2017-06-27"
+  ],
+  "release_date": "2017-06-27",
+  "url": "https://pypi.org/project/wxpy/0.3.9.8/"
+ },
+ {
+  "pool": "B2",
+  "name": "cn2an==0.5.4",
+  "comment_language": "Chinese (partial)",
+  "n_qualifying_py": 10,
+  "n_py_3_to_150_lines": 7,
+  "date_range": [
+   "2020-08-18",
+   "2020-08-18"
+  ],
+  "release_date": "2020-08-18",
+  "url": "https://pypi.org/project/cn2an/0.5.4/"
+ },
+ {
+  "pool": "B2",
+  "name": "pyarabic==0.6.10",
+  "comment_language": "Arabic strings/comments + English docstrings",
+  "n_qualifying_py": 15,
+  "n_py_3_to_150_lines": 4,
+  "date_range": [
+   "2020-09-02",
+   "2020-09-02"
+  ],
+  "release_date": "2020-09-02",
+  "url": "https://pypi.org/project/pyarabic/0.6.10/"
+ },
+ {
+  "pool": "B2",
+  "name": "qalsadi==0.3.6",
+  "comment_language": "Arabic comments/strings + English",
+  "n_qualifying_py": 25,
+  "n_py_3_to_150_lines": 9,
+  "date_range": [
+   "2020-08-09",
+   "2020-08-09"
+  ],
+  "release_date": "2020-08-09",
+  "url": "https://pypi.org/project/qalsadi/0.3.6/"
+ },
+ {
+  "pool": "B2",
+  "name": "pyafipws==2.7.1874",
+  "comment_language": "Spanish (Argentina) comments/identifiers (latin-1 encoded)",
+  "n_qualifying_py": 58,
+  "n_py_3_to_150_lines": 11,
+  "date_range": [
+   "2016-09-10",
+   "2016-09-10"
+  ],
+  "release_date": "2016-09-10",
+  "url": "https://pypi.org/project/pyafipws/2.7.1874/"
+ },
+ {
+  "pool": "B2",
+  "name": "pyboleto==0.3.0",
+  "comment_language": "Portuguese (Brazil) comments/docstrings",
+  "n_qualifying_py": 30,
+  "n_py_3_to_150_lines": 23,
+  "date_range": [
+   "2016-04-11",
+   "2016-04-11"
+  ],
+  "release_date": "2016-04-11",
+  "url": "https://pypi.org/project/pyboleto/0.3.0/"
+ },
+ {
+  "pool": "B2",
+  "name": "jaconv==0.2.4",
+  "comment_language": "Japanese (partial)",
+  "n_qualifying_py": 5,
+  "n_py_3_to_150_lines": 4,
+  "date_range": [
+   "2019-02-03",
+   "2019-02-03"
+  ],
+  "release_date": "2019-02-03",
+  "url": "https://pypi.org/project/jaconv/0.2.4/"
+ },
+ {
+  "pool": "B2",
+  "name": "jpholiday==0.1.4",
+  "comment_language": "Japanese comments",
+  "n_qualifying_py": 6,
+  "n_py_3_to_150_lines": 5,
+  "date_range": [
+   "2020-06-26",
+   "2020-06-26"
+  ],
+  "release_date": "2020-06-26",
+  "url": "https://pypi.org/project/jpholiday/0.1.4/"
+ },
+ {
+  "pool": "B2",
+  "name": "pymorphy2==0.9.1",
+  "comment_language": "Russian (partial; mostly English)",
+  "n_qualifying_py": 33,
+  "n_py_3_to_150_lines": 21,
+  "date_range": [
+   "2020-09-26",
+   "2020-09-26"
+  ],
+  "release_date": "2020-09-26",
+  "url": "https://pypi.org/project/pymorphy2/0.9.1/"
+ },
+ {
+  "pool": "A2",
+  "name": "DevEduu/Lista-Exercicios-Python3",
+  "date_range": [
+   "2022-01-01",
+   "2022-01-01"
+  ],
+  "n_candidate_py": 123,
+  "url": "https://github.com/DevEduu/Lista-Exercicios-Python3",
+  "head_commit_2026_12_17": "c2450db09105b5e7da7aceae60739e5d95ab6a8c",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "A2",
+  "name": "Pedro0901/python3-curso-em-video",
+  "date_range": [
+   "2021-07-04",
+   "2021-07-04"
+  ],
+  "n_candidate_py": 163,
+  "url": "https://github.com/Pedro0901/python3-curso-em-video",
+  "head_commit_2026_12_17": "2e8995a5352c1918e5da68e7868a613b938e9c29",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "A2",
+  "name": "divertimentos/Curso-Python-Gustavo-Guanabara",
+  "date_range": [
+   "2018-05-08",
+   "2021-11-06"
+  ],
+  "n_candidate_py": 133,
+  "url": "https://github.com/divertimentos/Curso-Python-Gustavo-Guanabara",
+  "head_commit_2026_12_17": "f05f73382f9e0bf78ccf321b1a50225c8cfb88ac",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "A2",
+  "name": "jplpereira/curso-em-video-exercicios-python",
+  "date_range": [
+   "2021-12-30",
+   "2021-12-30"
+  ],
+  "n_candidate_py": 1,
+  "url": "https://github.com/jplpereira/curso-em-video-exercicios-python",
+  "head_commit_2026_12_17": "38b8df22c67e30ee581f55addde92f073b1421bc",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "A2",
+  "name": "legna7/Python",
+  "date_range": [
+   "2021-10-15",
+   "2021-10-15"
+  ],
+  "n_candidate_py": 133,
+  "url": "https://github.com/legna7/Python",
+  "head_commit_2026_12_17": "52e0b642d1b7acc592ec82dd360c5697fb0765db",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "A2",
+  "name": "lucasmc64/python_cev",
+  "date_range": [
+   "2020-02-08",
+   "2021-01-30"
+  ],
+  "n_candidate_py": 528,
+  "url": "https://github.com/lucasmc64/python_cev",
+  "head_commit_2026_12_17": "aed942828913ff405941a7d86fb65ddcc79c414d",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "A2",
+  "name": "printf-ana/python-curso-em-video",
+  "date_range": [
+   "2020-05-05",
+   "2020-05-18"
+  ],
+  "n_candidate_py": 34,
+  "url": "https://github.com/printf-ana/python-curso-em-video",
+  "head_commit_2026_12_17": "26f812884035a0e70f1051e01ff37368fee1f189",
+  "note": "Added 2026-12-17: missing from the first manifest. Dates cover all .py files last committed on or before 2022-06-30."
+ },
+ {
+  "pool": "EXP-SCR",
+  "name": "matplotlib==3.3.3",
+  "url": "https://pypi.org/project/matplotlib/3.3.3/"
+ },
+ {
+  "pool": "EXP-SCR",
+  "name": "pygame==2.0.0",
+  "url": "https://pypi.org/project/pygame/2.0.0/"
+ },
+ {
+  "pool": "EXP-SCR",
+  "name": "pyqtgraph==0.11.1",
+  "url": "https://pypi.org/project/pyqtgraph/0.11.1/"
+ },
+ {
+  "pool": "EXP-SCR",
+  "name": "scikit-learn==0.23.2",
+  "url": "https://pypi.org/project/scikit-learn/0.23.2/"
+ },
+ {
+  "pool": "EXP-SCR",
+  "name": "sympy==1.7.1",
+  "url": "https://pypi.org/project/sympy/1.7.1/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "bleach==3.2.1",
+  "url": "https://pypi.org/project/bleach/3.2.1/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "cachetools==4.2.0",
+  "url": "https://pypi.org/project/cachetools/4.2.0/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "chardet==3.0.4",
+  "url": "https://pypi.org/project/chardet/3.0.4/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "colorama==0.4.4",
+  "url": "https://pypi.org/project/colorama/0.4.4/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "decorator==4.4.2",
+  "url": "https://pypi.org/project/decorator/4.4.2/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "itsdangerous==1.1.0",
+  "url": "https://pypi.org/project/itsdangerous/1.1.0/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "jsonschema==3.2.0",
+  "url": "https://pypi.org/project/jsonschema/3.2.0/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "mistune==0.8.4",
+  "url": "https://pypi.org/project/mistune/0.8.4/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "networkx==2.5",
+  "url": "https://pypi.org/project/networkx/2.5/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "packaging==20.8",
+  "url": "https://pypi.org/project/packaging/20.8/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "pycparser==2.20",
+  "url": "https://pypi.org/project/pycparser/2.20/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "pyparsing==2.4.7",
+  "url": "https://pypi.org/project/pyparsing/2.4.7/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "sortedcontainers==2.3.0",
+  "url": "https://pypi.org/project/sortedcontainers/2.3.0/"
+ },
+ {
+  "pool": "TRAIN",
+  "name": "werkzeug==1.0.1",
+  "url": "https://pypi.org/project/werkzeug/1.0.1/"
+ },
+ {
+  "pool": "NOV-EN, NOV-BUG",
+  "name": "refactory",
+  "url": "https://github.com/githubhuyang/refactory"
+ }
+]

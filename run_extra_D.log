@@ -1,0 +1,14 @@
+D 0 STY 5s
+D 0 CHR 27s
+D 0 PPL 12s
+D 0 GBM 93s
+D 1 STY 0s
+D 1 CHR 28s
+D 1 PPL 3s
+D 1 GBM 92s
+D 2 STY 0s
+D 2 CHR 26s
+D 2 PPL 2s
+D 2 GBM 91s
+max |refit - stored| score deviation: 9.403166743027214e-07
+done extra D

@@ -1,0 +1,22 @@
+G 0 STY 1s dev=3.90e-07
+G 0 CHR 1s dev=5.53e-08
+G 0 PPL 10s dev=2.37e-07
+G 0 GBM 9s dev=1.84e-01
+G 1 STY 0s dev=6.01e-07
+G 1 CHR 1s dev=5.74e-08
+G 1 PPL 1s dev=2.33e-07
+G 1 GBM 9s dev=3.88e-02
+G 2 STY 0s dev=8.29e-07
+G 2 CHR 1s dev=5.05e-08
+G 2 PPL 0s dev=2.38e-07
+G 2 GBM 9s dev=1.70e-01
+G 3 STY 0s dev=1.37e-07
+G 3 CHR 1s dev=5.64e-08
+G 3 PPL 1s dev=2.25e-07
+G 3 GBM 10s dev=3.48e-01
+G 4 STY 0s dev=7.80e-07
+G 4 CHR 1s dev=1.19e-07
+G 4 PPL 1s dev=2.38e-07
+G 4 GBM 9s dev=1.13e-01
+max |refit - stored| score deviation: 0.3483939554948847
+done extra G

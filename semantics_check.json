@@ -1,0 +1,54 @@
+{
+ "cmt_en": {
+  "preserved": 1001,
+  "applied": 1001
+ },
+ "cmt_pt": {
+  "preserved": 1001,
+  "applied": 1001
+ },
+ "cmt_zh": {
+  "preserved": 1001,
+  "applied": 1001
+ },
+ "cmt_ar": {
+  "preserved": 1001,
+  "applied": 1001
+ },
+ "ids_pt": {
+  "preserved": 639,
+  "applied": 639
+ },
+ "rt": {
+  "preserved": 728,
+  "applied": 728
+ },
+ "black": {
+  "preserved": 619,
+  "applied": 619
+ },
+ "noise": {
+  "preserved": 813,
+  "applied": 813
+ },
+ "deidiom": {
+  "preserved": 238,
+  "applied": 238
+ },
+ "idiom": {
+  "preserved": 72,
+  "applied": 72
+ },
+ "strip": {
+  "preserved": 428,
+  "applied": 428
+ },
+ "l2eng": {
+  "preserved": 99,
+  "applied": 99
+ },
+ "ids_en": {
+  "preserved": 3,
+  "applied": 3
+ }
+}
